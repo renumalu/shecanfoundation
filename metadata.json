@@ -1,0 +1,6 @@
+{
+  "name": "She Can Foundation Portal",
+  "description": "A comprehensive web portal for the She Can Foundation, a womens empowerment NGO. Features a landing page, contact and volunteer modules, full authentication, and a secure administration dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
